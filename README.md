@@ -1,4 +1,4 @@
-﻿# Astrophotography Planner (Idea #235)
+﻿# Astrophotography Planner
 
 A production-grade, evidence-based astrophotography planning engine for the science-industry skill cluster.
 
