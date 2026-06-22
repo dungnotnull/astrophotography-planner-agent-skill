@@ -1,0 +1,12 @@
+﻿{
+  "location": {"name": "Flagstaff, AZ", "lat": 35.2, "lon": -111.65, "elevation_m": 2100},
+  "equipment": {
+    "camera": "ZWO ASI2600MC",
+    "telescope": "William Optics RedCat 51",
+    "mount": "equatorial tracked",
+    "filters": ["L-Pro", "Ha 7nm", "OIII 7nm"]
+  },
+  "targets": ["Eagle Nebula (M16)"],
+  "dates": ["2026-07-15"],
+  "experience_level": "intermediate"
+}
